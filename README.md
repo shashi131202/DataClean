@@ -1,5 +1,3 @@
----
-
 # 📊 Data Analysis Project
 
 ## 📌 Overview
