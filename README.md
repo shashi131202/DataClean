@@ -34,6 +34,7 @@ It demonstrates how to explore, clean, and analyze datasets using popular Python
 
 ```
 DataAnalysis.ipynb   # Main notebook with code
+iris.csv             # Dataset
 README.md            # Project documentation
 ```
 
