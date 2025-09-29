@@ -76,12 +76,3 @@ README.md            # Project documentation
 * Preparing data for machine learning models
 
 ---
-
-## 📌 Future Improvements
-
-* Add detailed documentation inside the notebook
-* Include sample datasets
-* Automate repetitive analysis tasks
-* Extend visualizations with interactive dashboards
-
----
